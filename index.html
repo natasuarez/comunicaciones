@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio de Comunicaciones | SENA</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <!-- ENCABEZADO -->
+    <header class="encabezado">
+        <a href="#" class="logo" onclick="mostrarInicio(); return false;">
+            Comuni<span>cación.</span>
+        </a>
+
+        <nav>
+            <a href="#" onclick="mostrarInicio(); return false;">Inicio</a>
+            <a href="#aprendices" onclick="mostrarInicio()">Aprendices</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- PORTADA PRINCIPAL -->
+        <section id="inicio" class="inicio">
+            <div class="contenido-inicio">
+                <span class="etiqueta">PORTAFOLIO DIGITAL · SENA</span>
+                <h1>
+                    La comunicación nos conecta,
+                    <span>el aprendizaje nos transforma.</span>
+                </h1>
+                <p>
+                    Bienvenidos a nuestro portafolio digital de Comunicaciones,
+                    un espacio donde compartimos nuestros aprendizajes,
+                    experiencias y evidencias construidas durante el trimestre.
+                </p>
+                <a href="#aprendices" class="boton-principal">
+                    Conocer a los aprendices
+                </a>
+            </div>
+
+            <div class="decoracion">
+                <div class="circulo circulo-1"></div>
+                <div class="circulo circulo-2"></div>
+                <div class="texto-decorativo">
+                    <span>COMUNICAR</span>
+                    <strong>es conectar.</strong>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN DE ESTUDIANTES (Se llena desde principal.js) -->
+        <section id="aprendices" class="seccion-aprendices">
+            <div class="titulo-seccion">
+                <span class="etiqueta">NUESTRO EQUIPO</span>
+                <h2>Conoce a nuestros aprendices</h2>
+                <p>Selecciona un estudiante para conocer su proceso de aprendizaje.</p>
+            </div>
+
+            <!-- Aquí principal.js dibujará las 3 tarjetas -->
+            <div class="contenedor-estudiantes" id="contenedor-estudiantes"></div>
+        </section>
+
+        <!-- PERFIL INDIVIDUAL DE CADA ESTUDIANTE -->
+        <section id="perfil" class="perfil oculto">
+            <button class="boton-volver" onclick="mostrarInicio()">
+                ← Volver a los aprendices
+            </button>
+
+            <!-- INFORMACIÓN DEL ESTUDIANTE -->
+            <div class="encabezado-perfil">
+                <div id="datos-estudiante"></div>
+            </div>
+
+            <!-- MENÚ DE SECCIONES -->
+            <nav class="navbar-perfil" id="navbar-perfil"></nav>
+
+            <!-- CONTENIDO DE LAS SECCIONES -->
+            <div id="contenido-perfil"></div>
+        </section>
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+        <h3>Portafolio de Comunicaciones</h3>
+        <p>Servicio Nacional de Aprendizaje - SENA</p>
+        <p>Un espacio para aprender, comunicar y crecer.</p>
+    </footer>
+
+    <!-- 1. ARCHIVOS DE LOS ESTUDIANTES (Asegúrate de que los nombres coincidan con tu carpeta) -->
+    <script src="js/estudiantes/natalia.js"></script>
+    <script src="js/estudiantes/jose_david.js"></script>
+    <script src="js/estudiantes/santiago.js"></script>
+
+    <!-- 2. ARCHIVO PRINCIPAL (Debe ir siempre de último) -->
+    <script src="js/principal.js"></script>
+</body>
+</html>
